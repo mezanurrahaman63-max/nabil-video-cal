@@ -1,0 +1,28 @@
+{
+  "project_info": {
+    "project_number": "1084399410447",
+    "project_id": "nabil-video-call",
+    "storage_bucket": "nabil-video-call.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1084399410447:android:392deeb703f653adc2727a",
+        "android_client_info": {
+          "package_name": "com.nabil.nabil_video_call"
+        }
+      },
+      "api_key": [
+        {
+          "current_key": "AIzaSyBgSuOTneZwG211EsHLusw15kvNRrm9lvQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
